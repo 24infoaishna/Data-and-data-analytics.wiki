@@ -110,4 +110,123 @@ Benfits -
 
 *TLS offload lessens backend instance compute workloads
 * WAF-
-Is an OSI layer firewall 
+-Is an OSI layer firewall 
+-Is based on the open web application security project(owasp) rule sets
+-Protects against common web app exploits.
+
+* The AWS Elastic Load Balancer or ELB is a load balancing solution that takes client requests to the load balancers address.
+
+## Deploying a Network Load Balancer 
+-------------------------------------
+*EC2- Load Balancing -> target groups - choose target types (instances) -> group name -(App1TargetGroup1) -> Protocol and port (https:443)-> VPC (HTTP1) -> Health checks- next.
+
+*Register targets - create target group 
+
+*Create load balancer based on the target groups(network lb)-> internet facing -> VPC- specify region-> listeners and routing (TCP:443)- Create
+
+*Inside description of lb this DNS name is what clients that are connecting to the app, I say clients.
+
+## AWS Backup
+--------------
+*AWS Backup is a managed service in the AWS cloud, meaning we don't have to deal with the underlying infrastructure that actually makes it happen.
+
+
+*Using aws backup we have -
+-A centralized cloud backup using the aws backup console and cli tools.
+-Backups are stored in backup vault.
+
+* AWS BACKUP RESOURCES -
+
+-> AWS Backup is natively integrated with S3 and works with :
+
+EC2 instances
+EBS Volumes
+Amazon RDS database
+DynamoDB tables 
+EFS file systems 
+Storage Gateway volumes
+
+*AWS Backup policies-
+
+-> Backup scheduling and encryption 
+-> Backup retention
+-> Backup lifecycle management
+
+*AWS Backup High-Level steps-
+
+1. Create a backup plan 
+2. Assign resources to the plan i.e., items to be backed up. You can use tags to select resources.
+3. Optional: Create a new backup vault, you can organize multiple backups in different vaults.
+
+## Configuring AWS Backup Plans
+--------------------------------
+Step 1: AWS backups -> create backup plan (choose template)->name - BackupPlanEast1 -> backup rule configuration -> name - BackupRuleEast1-> -> choose frequency-> create backup vault->customize the backup window ->add tags(optional)- create plan
+
+Step 2: Assign resources name (ResourcassignmentEast1)
+1. Define resource selection (include all recourses) ->Refine selection using tags(optional)
+2. Select specific resource types.
+
+## Executing On-demand Backups
+------------------------------
+
+* AWS Backups 
+-Backup vaults - bakcupvault (edit access policy) using plicy generator
+- Backup plans ( we can edit this also )
+- Protected resources -> from here we can 
+create on-demand backup
+
+Select resource type (EC2: instance id)
+Backup window
+Retention period - always
+Backvault(choose existing or create new)
+IAM role 
+choose vss-create
+
+-Jobs
+
+## Restoring from an AWS Backup
+
+*Elastic File System, which is essentially shared folders in the cloud
+
+*AWS Backup - you can select a resource and restore it.
+
+-get in restore jobs in job option.
+
+## Creating Replicas of a MySQL Database -
+
+*It can be done for the existing mysql database or new one through RDS
+
+* Search RDS - create db
+-standard create -> Mysql- select version - select template (prod)-> availability zones -(default options)- create 
+
+NOTE ----database-1 ------ is created from actions we can choose failover -- choose failover(failover is imp as it create replicas of database)
+
+##Configuting MySQL Database Snapshots
+---------------------------------------
+
+RDS - Database
+
+- For already available cluster from maintenance and backup option we can create snapshot, it does not give permission if we try to create snapshot for any instance present under a db.
+
+-We can restore, copy, share,-- snapshot
+
+##Restoring snapshot data-
+--------------------------
+
+- RDS -> Snapshots -> from actions we can resotre snapshot -> choose db engine - AZ - settings - DB cluster identifier (database-1)
+-> under connectivity choose VPC (default)-> DB Subnet group - public access ------restore DB cluster.
+
+* We cannot restore already existing cluster.
+
+
+
+
+
+
+
+
+
+
+
+
+
