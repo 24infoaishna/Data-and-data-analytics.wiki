@@ -219,14 +219,19 @@ RDS - Database
 * We cannot restore already existing cluster.
 
 
-
-
-
-
-
-
-
-
-
-
-
+Important points-
+----------------
+1. data frequency - RPO
+2. You cannot restore RDS snapshots into an existing instance.
+3. you have created a MYSQL RDS Snapshot data which is included in snapshot - RDS instance storage volume.
+4. AWS  Backups stored in - Backup vault
+5. How does AWS Back up get the required permissions to perform backups - IAM role
+6. Which type of synchronization is used when replicating changes to a MySQL RDS replica - Asyncronous
+7. Default retrieval time for S3 Glacier Deep Archive items - 12 Hours
+8. You have used AWS Backup for an EFS which restore options are available-
+I) Full restore 
+II) Item-level restore
+9. You would like to create a snapshot of an EC2 instance with the three attached EBS volumes. What should you do -
+take as EC2 instance snapshot
+10. Which type of backup results from the first executed backup based on a backup plan-
+Full
