@@ -217,6 +217,62 @@ So an EMR notebook is a serverless notebook, and you can use it to run queries a
 -Provision and manage resources
 -Jobs created using table definition in data catalog
 
+##AWS Glue data sources
+
+*Well, it can get it from data stores such as Amazon S3 or Simple Storage Service, Amazon Relational Database Service, so MySQL, Microsoft SQL, PostgreSQL, third-party JDBC databases, Amazon DynamoDB, which is the NoSQL database, and MongoDB and Amazon DocumentDB.
+
+##AWS Glue data targets
+
+Amazon S3, you have the Amazon Relational Database Service, you have third-party JDBC databases and MongoDB and Amazon DocumentDB
+
+##AWS Glue concepts
+-job
+-crawler
+-script
+-trigger
+
+##Main compnents
+-aws glue console
+-Data catalog
+-crawler and classifiers
+-ETL operations 
+-streaming ETL
+-Jobs system
+
+
+##AWS Glue and schemas
+
+-Semi-structured
+-Relational 
+
+*other consideration
+
+-security
+-populating data catalog
+
+##AWS Lake Formation Functionality and Components
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
