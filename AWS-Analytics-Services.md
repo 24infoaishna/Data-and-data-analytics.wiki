@@ -252,19 +252,116 @@ Amazon S3, you have the Amazon Relational Database Service, you have third-party
 
 ##AWS Lake Formation Functionality and Components
 
+-Managed service 
+-Build, secure, and managed data lakes
+-Automates tasks and simplify setup
+
+##AWS Lake formation functionality-
+
+1 Register amazon s3 buckets and paths
+2 Manage data flows
+3 Create and manage data catalog
+4 define access policies to metadata and data
+
+##Components
+-Lake formation console
+-Lake formation API and CLI
+-Other AWS services
+
+##Getting started with AWS Lake formation
+
+*First thing you need to do is create that AWS account. You want to create an administrative IAM user, create an IAM role for workflows, create a data lake administrator, configure your Data Catalog, then optionally permit data filtering on Amazon EMR clusters, and optionally provide access to Data Catalog encrypted key. And that's it. Once you're ready to go, you can start ingesting data from your sources into your data lake.
+
+##AWS Lake formation security considerations
+
+-Data protection
+-infrastructure security
+-Access control to metadata and data 
+-security event logging
 
 
+##Amazon Kinesis Data Streams Activities & Advantages
+
+-Real-time collection and processing of data records
+-Kinesis data streams applications
+
+#Amazon kinesis data streams activities
+
+-Log and data feed processing
+-Real-time metrics
+-Real-time data analytics
+-Complex processing or streams
+
+#Advantages-
+
+-Real-time data aggregation
+-Durability and elasticity
+-Reduces operational load
+-Concurrent processing
+-Fault-tolerant data consumptiion
+
+##Working with kinesis data stream
+
+-Know initial size
+-Creation
+-Updating
+
+##Other considerations
+
+-high level architecture
+-Producers
+-Consumers
+-Quotas and limits
+
+##Creating an Amazon Kinesis stream
+
+-search cloud9 
+-create enviornment
+--give name (DataIngestion)
+--configure(default)
+--create environment
+
+*producer sends it to kinesis and consumer reads
+
+-Open terminal 
+
+--aws sts get-caller-identity(give this smd for user info)
+The output includes the "Account", the "UserId" and the "Arn".
+
+--curl -s https://data-processing.serverlessworkshops.io/client/client.tar | tar-xv
+
+-search kinesis -create data streams 
+create wildrydes
+./producer
+........................................
+(check under monitoring in kinesis will see metrics)
+
+-in new terminal 
+./consumer
 
 
+##Aggregating an Amazon kinesis stream
 
+-So this application that we're going to deploy is going to read from our previous Amazon Kinesis Data Stream, and make calculations like total distance travel, and give it back to us in a summarized form.
 
+-srch cloud9
+-search kinesis
 
+*Important points-
 
+Which services are necessary to create a solution that allows users to process data from Kinesis and store it in a NoSQL database solution?
 
+ans - IAM
+Lambda
+kinesis
+dynaodb
 
+Which option is available to the user to be able to perform queries on the data that exists in S3, without having to leave the S3 console?
+s3 select
 
-
-
+Data Lake requires the use of additional AWS services to perform its function of building, securing, and managing data lakes. Which of the options are the services that data lake deems essential?
+IAM
+aws glue
 
 
 
