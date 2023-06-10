@@ -41,3 +41,27 @@ Financial services and life sciences
 *AWS Step Functions has a limit of 25,000 transitions in a single execution and a payload limit of 1 MB. The free tier however, includes 4000 state transitions per month if they're exceeded, however, they are priced at 0.025$ per 1,000 state transitions. Please note that these are the prices at the time of the recording. Given the dynamic nature of pricing, these could be dated even next week.
 
 *Use Cases
+
+-can be used to create machine learning workflows. The step functions can be used to coordinate various jobs that are required to build, train, and deploy machine learning algorithms.
+
+##Real-time and Video Data Pipelines 
+
+describe how real-time and video data engineering pipelines work
+
+In this video, we will discuss the Data Engineering Pipelines, including real-time data and video data. First of all, let us discuss the factors to consider when choosing a Data Engineering Pipeline. The first factor is the reason for creating the pipeline, including the source of data and the destination of the data. Second factor is the data itself, along with the information about the data volume and whether the data is stored or a streaming data and whether the data follows some structure or it's unstructured data. Finally, it's important to ascertain the use cases for the data. For example, Is the data is to be used for analytics or machine learning or to make a more informed business intelligence decision? Next, let us discuss the case for Real-time data.
+
+In the case of streaming or Real-time data, the pipeline structure typically consist of the origin of the data stream, parsing and filtering of the data into smaller individual events, and then filtering the reduced data set to events of interest for the particular use case. From there on, the pipeline structure consist of data transformation and then loading the data into destination data lake. Real-time data is collected from various sources such as logs, mobile devices, or sensors. Then is send to stream processing platforms
+
+such as Amazon Kinesis. From Amazon Kinesis data can be sent for data ingestion to a data lake, and as we've discussed earlier, data lakes are based on object storage services such as Amazon S3. Once the data transformation and data ingestion steps are successful, the process data can be analyzed immediately using Amazon services or can be utilized for machine learning applications. Now let us discuss the Video data pipeline, video data coming from devices is loaded to Amazon Kinesis video streams, from where it can be sent to Amazon Rekognition, which is a machine learning service that analyzes the video streams and identifies objects, people, text, or scenes within the video. The processed video stream can then be sent directly to Amazon EC2 or Kinesis data analytics or Kinesis Data Firehose. Moreover, we can utilize other Amazon services to invoke other interactions as well.
+
+11. Video: Batch Processing and Analytics Pipelines (it_clawsml_04_enus_11)
+
+Upon completion of this video, you will be able to describe how batch processing and analytics data engineering pipelines work.
+Objectives
+describe how batch processing and analytics data engineering pipelines work
+[Video description begins] Topic title: Batch Processing and Analytics Pipelines. Your host for this session is Garv Khurana. [Video description ends]
+In this video, we will advance our discussion on Data Engineering Pipelines, including Batch processing and analytics. First, we will discuss Batch processing, batch processing pipelines make it easier for the users to manage and monitor batch processing jobs and scale the computational requirements based on the needs. As batch processing is integrated with native AWS services, it makes it easier to automate and configure resources required to manage complex processing pipelines. For example, using AWS data pipeline data from an AWS data source or from a clients databases loaded onto Amazon S3 bucket in various formats. Such as CSV from RDS or JSON coming from Amazon DynamoDB. This data can
+
+then be extracted and transformed using services like Glue or can be loaded into Amazon S3 bucket in its native format. The batch service can then be used to manage various batch processing tasks in such a pipeline.
+
+Next, let us discuss the analytics layer in the Data Engineering Pipeline. Data in an AWS warehouse can be analyze using Amazon EMR, which is a tool for processing and analyzing big data using open-source tools such as Spark, Hive, Flink, and Presto. Data can also be analyzed using Amazon Redshift to gain new insights from it. Amazon Redshift is a cloud data warehouse that allows users to query and combine structure or semi-structured data across the warehouse using standard SQL. It also allows users to save results of the queries back to S3 data bucket for further analytics using services like Amazon EMR, Athena or SageMaker and after a successful data analysis, data from any of these processes can be sent to Amazon QuickSight for creating dashboards and gaining better visual insights.
