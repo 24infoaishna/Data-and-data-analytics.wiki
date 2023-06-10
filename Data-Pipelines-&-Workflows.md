@@ -54,7 +54,7 @@ In the case of streaming or Real-time data, the pipeline structure typically con
 
 such as Amazon Kinesis. From Amazon Kinesis data can be sent for data ingestion to a data lake, and as we've discussed earlier, data lakes are based on object storage services such as Amazon S3. Once the data transformation and data ingestion steps are successful, the process data can be analyzed immediately using Amazon services or can be utilized for machine learning applications. Now let us discuss the Video data pipeline, video data coming from devices is loaded to Amazon Kinesis video streams, from where it can be sent to Amazon Rekognition, which is a machine learning service that analyzes the video streams and identifies objects, people, text, or scenes within the video. The processed video stream can then be sent directly to Amazon EC2 or Kinesis data analytics or Kinesis Data Firehose. Moreover, we can utilize other Amazon services to invoke other interactions as well.
 
-11. Video: Batch Processing and Analytics Pipelines (it_clawsml_04_enus_11)
+11. Video: Batch Processing and Analytics Pipelines 
 
 Upon completion of this video, you will be able to describe how batch processing and analytics data engineering pipelines work.
 Objectives
@@ -65,3 +65,13 @@ In this video, we will advance our discussion on Data Engineering Pipelines, inc
 then be extracted and transformed using services like Glue or can be loaded into Amazon S3 bucket in its native format. The batch service can then be used to manage various batch processing tasks in such a pipeline.
 
 Next, let us discuss the analytics layer in the Data Engineering Pipeline. Data in an AWS warehouse can be analyze using Amazon EMR, which is a tool for processing and analyzing big data using open-source tools such as Spark, Hive, Flink, and Presto. Data can also be analyzed using Amazon Redshift to gain new insights from it. Amazon Redshift is a cloud data warehouse that allows users to query and combine structure or semi-structured data across the warehouse using standard SQL. It also allows users to save results of the queries back to S3 data bucket for further analytics using services like Amazon EMR, Athena or SageMaker and after a successful data analysis, data from any of these processes can be sent to Amazon QuickSight for creating dashboards and gaining better visual insights.
+
+##Important points-
+
+1. What open-source data analysis tools can be used to analyze AWS warehouse data?
+SPARK FLINK
+2. What is the role of a ‘Pipeline Definition’ when configuring AWS Data Pipeline?
+To specify business logic of data management
+
+3. Which statement about AWS Step Functions is false?
+Does not allow changes and addition of steps without writing code
